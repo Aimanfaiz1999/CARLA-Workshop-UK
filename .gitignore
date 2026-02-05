@@ -1,0 +1,26 @@
+# Ignore heavy training outputs
+Rounds/
+Rounds1/
+runs/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Model weights
+*.pt
+*.pth
+
+# Logs
+*.log
+
+# Images/data
+*.png
+*.jpg
+*.jpeg
+*.csv
+*.mp4
+
+# Virtual env
+aiman/
+venv/
